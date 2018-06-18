@@ -1,8 +1,8 @@
-	- SOAP webservice testing
-	- REST webservice testing
+	- SOAP webservice testing (XML, WSDL, standards based, heavyweight)
+	- REST webservice testing (lightweight, URL based, simple CRUD operations)
 	- ReadyAPI (SoapUI) Groovy scripting
 	- Execution of Automated tests and generation of reports for stakeholders
-	- Execution of Regression and Smoke Tests
+	- Execution of Regression and Smoke Tests (deployment)
 
 	- SpecFlow integration into CI environment
 	- Step definitions written in C#
