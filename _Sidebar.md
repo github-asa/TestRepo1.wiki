@@ -1,1 +1,1 @@
-Test Sidebar
+This is a Test Sidebar
